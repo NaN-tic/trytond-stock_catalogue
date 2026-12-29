@@ -36,3 +36,15 @@ class CatalogueLine(sequence_ordered(), ModelSQL, ModelView):
     def on_change_with_unit(self, name=None):
         if self.product:
             return self.product.default_uom.id
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.product:
+            parts.append(self.product.rec_name)
+        if self.max_quantity is not None:
+            parts.append(str(self.max_quantity))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('product.rec_name', *clause[1:])]
