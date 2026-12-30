@@ -171,3 +171,15 @@ msgstr "Catálogos"
 msgctxt "view:stock.location.catalogue:"
 msgid "Lines"
 msgstr "Líneas"
+
+msgctxt "model:res.user-stock.location.catalogue,string:"
+msgid "User - Stock Location Catalogue"
+msgstr "Usuario - Catálogo"
+
+msgctxt "model:stock.location.catalogue,string:"
+msgid "Stock Location Catalogue"
+msgstr "Catálogo de la ubicación"
+
+msgctxt "model:stock.location.catalogue.line,string:"
+msgid "Stock Location Catalogue Line"
+msgstr "Línea del catálogo de la ubicación"
